@@ -4,7 +4,7 @@
 // test/" and the auto-generated flowchart diagram in
 // "docs/flowchart-gen/generate.js"). Extracted 2026-08-07 after a diagram
 // generated from a hand-copied second version of this logic drew Path A
-// wrong (see docs/ROB-ME_design_decisions.md) — a single copy that every
+// wrong (see docs/ROBME_design_decisions.md) — a single copy that every
 // consumer requires/imports makes that class of drift structurally
 // impossible instead of relying on manually keeping copies in sync.
 // UMD-style export: `module.exports` under Node, `window.RobMeDecisionTree`

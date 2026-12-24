@@ -53,12 +53,12 @@ comment at its own top marking whether it's a permanent "log file" (stays in
 
 | File | Function |
 |---|---|
-| `ROB-ME_design_decisions.md` | **Session log.** Chronological, dated record of every decision and change made in each working session — same role as a `session_log.md` in other projects. Newest entries at the bottom. Read this first to see what's happened and why. |
-| `ROB-ME_user_tasks.md` | Open action items only Phoebe can do (decisions, external accounts, manual verification). Checked off and moved to the completed file once confirmed done. |
-| `ROB-ME_user_tasks_completed.md` | Append-only historical record of everything already done, moved out of `ROB-ME_user_tasks.md` to keep that file short. |
-| `ROB-ME_app_architecture.md` | Current architecture reference — standalone vs. online modes, save file format, auth design. |
-| `ROB-ME_style_guide.md` | Visual design reference (colors, typography, spacing, components) for the app and all exported/standalone documents. |
-| `ROB-ME_future_additions.md` | Ideas and changes explicitly tabled for a later round, not part of the current build. |
+| `ROBME_design_decisions.md` | **Session log.** Chronological, dated record of every decision and change made in each working session — same role as a `session_log.md` in other projects. Newest entries at the bottom. Read this first to see what's happened and why. |
+| `ROBME_user_tasks.md` | Open action items only Phoebe can do (decisions, external accounts, manual verification). Checked off and moved to the completed file once confirmed done. |
+| `ROBME_user_tasks_completed.md` | Append-only historical record of everything already done, moved out of `ROBME_user_tasks.md` to keep that file short. |
+| `ROBME_app_architecture.md` | Current architecture reference — standalone vs. online modes, save file format, auth design. |
+| `ROBME_style_guide.md` | Visual design reference (colors, typography, spacing, components) for the app and all exported/standalone documents. |
+| `ROBME_future_additions.md` | Ideas and changes explicitly tabled for a later round, not part of the current build. |
 | `docs/.archive/` | Fully-resolved or superseded docs, kept for history but no longer actively maintained. |
 
 ## Versioning

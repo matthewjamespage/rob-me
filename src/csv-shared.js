@@ -1,5 +1,5 @@
 // Field list + CSV encoding shared between app.js (runs in the browser) and
-// build.js (runs in Node, to generate dist/ROB-ME_template_progress.csv) so
+// build.js (runs in Node, to generate dist/ROBME_template_progress.csv) so
 // the two can never drift apart the way a hand-maintained template file did.
 // UMD-style export: `module.exports` under Node, `window.RobMeShared` in the
 // browser (loaded via a plain <script> tag before app.js).

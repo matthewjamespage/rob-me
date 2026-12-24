@@ -74,8 +74,8 @@ getAllVarnames(1, 1).forEach((varname) => {
   templateRows.push([varname, varname === "n_ma" ? 1 : ""]);
 });
 fs.writeFileSync(
-  path.join(distDir, "ROB-ME_template_progress.csv"),
+  path.join(distDir, "ROBME_template_progress.csv"),
   "﻿" + encodeCsv(templateRows),
   "utf-8"
 );
-console.log("Generated ROB-ME_template_progress.csv in dist/");
+console.log("Generated ROBME_template_progress.csv in dist/");

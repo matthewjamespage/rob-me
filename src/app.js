@@ -17,7 +17,7 @@
   const MAX_PLOT_FILE_BYTES = 10 * 1024 * 1024; // 10MB — soft warning, not enforced
   // Field list + CSV encoding live in csv-shared.js (loaded before this
   // script) so build.js can reuse the exact same logic to generate
-  // dist/ROB-ME_template_progress.csv without risking drift.
+  // dist/ROBME_template_progress.csv without risking drift.
   const {
     STEP1_FIELD_SUFFIXES,
     STEP4_MA_FIELD_SUFFIXES,
@@ -2260,7 +2260,7 @@
   // The user-facing Save/Resume format: a "varname,value" CSV (editable in
   // any spreadsheet app, pasteable from other software), plus separate image
   // downloads for any forest/funnel plots (CSV cells can't hold binary data —
-  // see docs/ROB-ME_style_guide.md and the user guide for why). Internal
+  // see docs/ROBME_style_guide.md and the user guide for why). Internal
   // localStorage autosave stays JSON regardless — it never leaves the browser
   // so there's no editability requirement to satisfy there.
 

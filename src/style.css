@@ -3,7 +3,7 @@
   --border: #ccc;
   --accent: #2C6FAC;
 
-  /* Semantic palette — see docs/ROB-ME_style_guide.md. New components should
+  /* Semantic palette — see docs/ROBME_style_guide.md. New components should
      reference these rather than hardcoding hex values. */
   --color-primary: #2C6FAC;
   --color-primary-dark: #1A4F8A;
@@ -571,12 +571,13 @@ table.codebook tr:nth-child(even) td {
   border: 1px solid var(--border);
   padding: 4px 8px;
   font-size: 0.85rem;
-  color: #000;
 }
 
+/* Black only on the coloured symbol boxes; the explanation cells follow the page text colour (dark mode). */
 .step2-key-table .key-cell {
   text-align: center;
   width: 30px;
+  color: #000;
 }
 
 /* "Freeze panes" for Step 2's results matrix (like Excel): .step2-table
@@ -808,6 +809,10 @@ table.codebook tr:nth-child(even) td {
   border: 1px solid var(--border);
   padding: 6px 10px;
   text-align: left;
+}
+
+/* Body rows always carry a pale RoB colour, so black text; the header has no fill and follows the page colour. */
+.summary-table td {
   color: #000;
 }
 
@@ -896,7 +901,8 @@ table.codebook tr:nth-child(even) td {
     color: #cfe4fb;
     border-bottom-color: #7fb2e0;
   }
-  h2 {
+  h2,
+  .resume-dialog h2 {
     color: #7fb2e0;
   }
 
